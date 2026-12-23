@@ -1,0 +1,5 @@
+NAME                IMAGE                                  COMMAND                  SERVICE      CREATED       STATUS                 PORTS
+root-ldap-1         ghcr.io/goauthentik/ldap:2026.8.5      "/ldap"                  ldap         4 weeks ago   Up 13 days (healthy)   9300/tcp, 0.0.0.0:389->3389/tcp, [::]:389->3389/tcp, 0.0.0.0:636->6636/tcp, [::]:636->6636/tcp
+root-postgresql-1   docker.io/library/postgres:16-alpine   "docker-entrypoint.s…"   postgresql   5 weeks ago   Up 4 weeks (healthy)   5432/tcp
+root-server-1       ghcr.io/goauthentik/server:2026.8.5    "dumb-init -- ak ser…"   server       5 weeks ago   Up 4 weeks (healthy)   0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp, 0.0.0.0:9443->9443/tcp, [::]:9443->9443/tcp
+root-worker-1       ghcr.io/goauthentik/server:2026.8.5    "dumb-init -- ak wor…"   worker       5 weeks ago   Up 4 weeks (healthy)   

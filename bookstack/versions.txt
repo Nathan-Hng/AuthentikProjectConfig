@@ -1,0 +1,4 @@
+Laravel Framework 12.71.0
+PHP 8.4.28 (cli) (built: Nov 18 2026 10:55:31) (NTS)
+Server version: Apache/2.4.71 (Debian)
+mariadb from 11.8.9-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper

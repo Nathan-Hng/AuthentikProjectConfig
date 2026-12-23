@@ -1,0 +1,2 @@
+pptpd: enabled / inactive
+wg-quick@wg0: disabled / inactive

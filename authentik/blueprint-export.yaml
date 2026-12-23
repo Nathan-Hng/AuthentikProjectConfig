@@ -1,0 +1,3755 @@
+context: {}
+entries:
+- attrs:
+    attributes:
+      notes: 'A group with an auto-generated role that allows its members to create
+        agent users.
+
+        '
+    is_superuser: false
+    name: authentik Agent-Users
+    parents: []
+    roles:
+    - 93f43ca6-d204-4a19-9b4b-3032e5c5fc22
+    users: []
+  conditions: []
+  identifiers:
+    pk: d3853231-b492-44aa-9545-6dd11dbd84ea
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: true
+    name: authentik Admins
+    parents: []
+    roles: []
+    users:
+    - 4
+  conditions: []
+  identifiers:
+    pk: 94fc9fd5-d6a0-437a-9e59-b77f517b5efe
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      notes: 'A group with an auto-generated role that allows read-only permissions
+        on all objects.
+
+        '
+    is_superuser: false
+    name: authentik Read-only
+    parents: []
+    roles:
+    - 874a5bd4-124e-4343-aa90-9d005d2acb11
+    users: []
+  conditions: []
+  identifiers:
+    pk: 8275c4f5-2070-4763-af5d-2f52c56aa3b8
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: ecole
+    parents: []
+    roles: []
+    users: []
+  conditions: []
+  identifiers:
+    pk: 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: gouvernance
+    parents:
+    - 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+    roles: []
+    users: []
+  conditions: []
+  identifiers:
+    pk: b77e5cce-1166-4f34-8729-6c444360a9a7
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: direction
+    parents:
+    - b77e5cce-1166-4f34-8729-6c444360a9a7
+    roles: []
+    users:
+    - 9
+  conditions: []
+  identifiers:
+    pk: 197795fa-31a6-49a0-bbce-d705ec4d54c4
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: administration
+    parents:
+    - b77e5cce-1166-4f34-8729-6c444360a9a7
+    roles: []
+    users:
+    - 10
+  conditions: []
+  identifiers:
+    pk: dc82205d-088b-43c6-86b2-85700c6005de
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: enseignants
+    parents:
+    - 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+    roles: []
+    users:
+    - 8
+    - 10
+    - 14
+    - 17
+  conditions: []
+  identifiers:
+    pk: 5beacad1-9e41-4e38-a0b9-0955c8c75623
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: eleves
+    parents:
+    - 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+    roles: []
+    users: []
+  conditions: []
+  identifiers:
+    pk: bf8e3b8d-f3a5-4adf-b193-c5f4460c2cd3
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: classe-cin3b
+    parents:
+    - bf8e3b8d-f3a5-4adf-b193-c5f4460c2cd3
+    roles: []
+    users:
+    - 5
+    - 15
+    - 16
+  conditions: []
+  identifiers:
+    pk: 8617dee6-f721-45cc-a7b4-773d40682676
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: classe-cin3a
+    parents:
+    - bf8e3b8d-f3a5-4adf-b193-c5f4460c2cd3
+    roles: []
+    users:
+    - 6
+  conditions: []
+  identifiers:
+    pk: 476b461f-c3fb-489a-8fdf-8eff9976e3e1
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: false
+    name: classe-cid2b
+    parents:
+    - bf8e3b8d-f3a5-4adf-b193-c5f4460c2cd3
+    roles: []
+    users:
+    - 7
+  conditions: []
+  identifiers:
+    pk: 0e0ff4a8-b2d2-4ea2-acb9-ba28d78716c3
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    is_superuser: true
+    name: admins-it
+    parents: []
+    roles: []
+    users:
+    - 11
+  conditions: []
+  identifiers:
+    pk: d7e24355-bdaf-4796-afea-8f9d9948bb89
+  model: authentik_core.group
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    email: ''
+    groups: []
+    is_active: true
+    last_login: null
+    name: Outpost authentik Embedded Outpost Service-Account
+    path: goauthentik.io/outposts
+    roles:
+    - eb62beed-cc56-4949-9169-747f3befec49
+    type: internal_service_account
+    username: ak-outpost-37615ff294364c2d98e96744017f0d1c
+  conditions: []
+  identifiers:
+    pk: 2
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    email: admin@mystral.internal
+    groups:
+    - 94fc9fd5-d6a0-437a-9e59-b77f517b5efe
+    is_active: true
+    last_login: '2026-12-16T08:30:31.854828Z'
+    name: authentik Default Admin
+    path: users
+    roles: []
+    type: internal
+    username: akadmin
+  conditions: []
+  identifiers:
+    pk: 4
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: noperm@mystral.internal
+    groups: []
+    is_active: true
+    last_login: '2026-12-16T08:33:08.775585Z'
+    name: noperm
+    path: users
+    roles: []
+    type: internal
+    username: noperm
+  conditions: []
+  identifiers:
+    pk: 18
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: admin-it@mystral.internal
+    groups:
+    - d7e24355-bdaf-4796-afea-8f9d9948bb89
+    is_active: true
+    last_login: '2026-12-16T09:20:00.940561Z'
+    name: admin-it
+    path: sie/admins-it
+    roles: []
+    type: internal
+    username: admin-it
+  conditions: []
+  identifiers:
+    pk: 11
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: c.schaffter@mystral.internal
+    groups:
+    - 5beacad1-9e41-4e38-a0b9-0955c8c75623
+    is_active: true
+    last_login: '2026-12-09T09:14:13.712567Z'
+    name: c.schaffter
+    path: users/enseignants
+    roles: []
+    type: internal
+    username: c.schaffter
+  conditions: []
+  identifiers:
+    pk: 8
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: nathan@mystral.internal
+    groups:
+    - 8617dee6-f721-45cc-a7b4-773d40682676
+    is_active: true
+    last_login: '2026-12-16T09:23:13.594659Z'
+    name: nathan
+    path: users/eleves
+    roles: []
+    type: internal
+    username: nathan
+  conditions: []
+  identifiers:
+    pk: 15
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: doyen@mystral.internal
+    groups:
+    - dc82205d-088b-43c6-86b2-85700c6005de
+    - 5beacad1-9e41-4e38-a0b9-0955c8c75623
+    is_active: true
+    last_login: '2026-12-16T09:23:54.789245Z'
+    name: doyen
+    path: users/administration
+    roles: []
+    type: internal
+    username: doyen
+  conditions: []
+  identifiers:
+    pk: 10
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: prof2@mystral.internal
+    groups:
+    - 5beacad1-9e41-4e38-a0b9-0955c8c75623
+    is_active: true
+    last_login: '2026-12-16T07:08:51.432194Z'
+    name: prof2
+    path: users/enseignants
+    roles: []
+    type: internal
+    username: prof2
+  conditions: []
+  identifiers:
+    pk: 17
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      goauthentik.io/user/token-expires: false
+    email: ''
+    groups: []
+    is_active: true
+    last_login: '2026-12-16T09:24:12.151817Z'
+    name: svc-ldap
+    path: goauthentik.io/service-accounts
+    roles:
+    - 9b94b211-b290-4963-8bd7-f465bd70d928
+    type: service_account
+    username: svc-ldap
+  conditions: []
+  identifiers:
+    pk: 12
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: dev@mystral.internal
+    groups:
+    - 0e0ff4a8-b2d2-4ea2-acb9-ba28d78716c3
+    is_active: true
+    last_login: '2026-11-18T09:16:16.955481Z'
+    name: dev
+    path: users/eleves
+    roles: []
+    type: internal
+    username: dev
+  conditions: []
+  identifiers:
+    pk: 7
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: william@mystral.internal
+    groups:
+    - 476b461f-c3fb-489a-8fdf-8eff9976e3e1
+    is_active: true
+    last_login: '2026-12-16T07:12:29.844732Z'
+    name: william
+    path: users/eleves
+    roles: []
+    type: internal
+    username: william
+  conditions: []
+  identifiers:
+    pk: 6
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    email: ''
+    groups: []
+    is_active: true
+    last_login: null
+    name: Outpost ldap-outpost Service-Account
+    path: goauthentik.io/outposts
+    roles:
+    - b928ef65-3378-4b99-b4ce-d3ad9624ab95
+    type: internal_service_account
+    username: ak-outpost-cf4a4569cc1e4010b7bba67b791f06ca
+  conditions: []
+  identifiers:
+    pk: 13
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: directeur@mystral.internal
+    groups:
+    - 197795fa-31a6-49a0-bbce-d705ec4d54c4
+    is_active: true
+    last_login: '2026-11-25T07:52:05.967553Z'
+    name: directeur
+    path: users/direction
+    roles: []
+    type: internal
+    username: directeur
+  conditions: []
+  identifiers:
+    pk: 9
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: evan@mystral.internal
+    groups:
+    - 8617dee6-f721-45cc-a7b4-773d40682676
+    is_active: true
+    last_login: '2026-12-09T08:09:26.462855Z'
+    name: evan
+    path: users/eleves
+    roles: []
+    type: internal
+    username: evan
+  conditions: []
+  identifiers:
+    pk: 16
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: prof@mystral.internal
+    groups:
+    - 5beacad1-9e41-4e38-a0b9-0955c8c75623
+    is_active: false
+    last_login: '2026-12-09T08:59:32.906519Z'
+    name: prof
+    path: users/enseignants
+    roles: []
+    type: internal
+    username: prof
+  conditions: []
+  identifiers:
+    pk: 14
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    attributes:
+      settings:
+        locale: ''
+    email: danylo@mystral.internal
+    groups:
+    - 8617dee6-f721-45cc-a7b4-773d40682676
+    is_active: true
+    last_login: '2026-12-09T07:03:26.903521Z'
+    name: danylo
+    path: users/eleves
+    roles: []
+    type: internal
+    username: danylo
+  conditions: []
+  identifiers:
+    pk: 5
+  model: authentik_core.user
+  permissions: []
+  state: present
+- attrs:
+    backchannel_providers: []
+    group: ''
+    meta_description: ''
+    meta_hide: false
+    meta_icon: ''
+    meta_launch_url: ''
+    meta_publisher: ''
+    name: LDAP
+    open_in_new_tab: false
+    policy_engine_mode: any
+    provider: 3
+    slug: ldap
+  conditions: []
+  identifiers:
+    pk: e3790afb-5d0b-4f9c-a513-dd1a1f5b9886
+  model: authentik_core.application
+  permissions: []
+  state: present
+- attrs:
+    backchannel_providers: []
+    group: ''
+    meta_description: ''
+    meta_hide: false
+    meta_icon: ''
+    meta_launch_url: ''
+    meta_publisher: ''
+    name: Grafana
+    open_in_new_tab: false
+    policy_engine_mode: any
+    provider: 5
+    slug: grafana
+  conditions: []
+  identifiers:
+    pk: 4e09c766-f8f4-4391-a8a5-555715090194
+  model: authentik_core.application
+  permissions: []
+  state: present
+- attrs:
+    description: Autogenerated by authentik for Outpost authentik Embedded Outpost
+    expires: null
+    expiring: false
+    identifier: ak-outpost-37615ff2-9436-4c2d-98e9-6744017f0d1c-api
+    intent: api
+    managed: goauthentik.io/outpost/ak-outpost-37615ff2-9436-4c2d-98e9-6744017f0d1c-api
+    user: 2
+  conditions: []
+  identifiers:
+    pk: f149c278-5685-4ed4-8cfd-aafecc43ea99
+  model: authentik_core.token
+  permissions: []
+  state: present
+- attrs:
+    description: ''
+    expires: '2027-11-13T09:21:23.454025Z'
+    expiring: false
+    identifier: service-account-svc-ldap-password
+    intent: app_password
+    managed: null
+    user: 12
+  conditions: []
+  identifiers:
+    pk: 5f23b778-02db-4a50-95e5-e8c7abe607c2
+  model: authentik_core.token
+  permissions: []
+  state: present
+- attrs:
+    description: Autogenerated by authentik for Outpost ldap-outpost
+    expires: null
+    expiring: false
+    identifier: ak-outpost-cf4a4569-cc1e-4010-b7bb-a67b791f06ca-api
+    intent: api
+    managed: goauthentik.io/outpost/ak-outpost-cf4a4569-cc1e-4010-b7bb-a67b791f06ca-api
+    user: 13
+  conditions: []
+  identifiers:
+    pk: 89792713-7b06-43fa-b06f-d5a7d58d4aca
+  model: authentik_core.token
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Identity
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Given Name
+    managed: goauthentik.io/object-attrs/user/identity/given_name
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 28476e2a-7292-456c-b245-9323e3ce372c
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Identity
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Family Name
+    managed: goauthentik.io/object-attrs/user/identity/family_name
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: b62a69ef-1bfc-495a-8f68-1e66b9d54059
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    group: Settings
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Locale
+    managed: goauthentik.io/object-attrs/user/settings/locale
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: b4cf88cb-68d5-40dd-afc4-25fe5daf1290
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Address
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Street
+    managed: goauthentik.io/object-attrs/user/address/street
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 6753e1e3-3ecd-493b-aca9-518b9c56d6fa
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Address
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Region
+    managed: goauthentik.io/object-attrs/user/address/region
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 01fb20ab-27d5-4532-b806-b85d170d1ee9
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Locality
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Location
+    managed: goauthentik.io/object-attrs/user/address/locality
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 8d1f4d64-5426-4542-8bee-50d8af21e0a0
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Address
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Postal code
+    managed: goauthentik.io/object-attrs/user/address/postal_code
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 64855dc3-5afd-4b3d-aa00-58f725e93f67
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Contact
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Phone number(s)
+    managed: goauthentik.io/object-attrs/user/contact/phone_number
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 2825815e-cfeb-4b33-a549-2b2088f845ba
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Unix
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Shell
+    managed: goauthentik.io/object-attrs/user/unix/shell
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 5563adac-f068-4101-be55-74cdcba9b8e7
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Employee
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Employee Number
+    managed: goauthentik.io/object-attrs/user/employee/number
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 531c8f7d-aea7-4b84-b169-79a4884feeb9
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Employee
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Title
+    managed: goauthentik.io/object-attrs/user/employee/job_title
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: cc6f7675-2feb-49b8-a81d-801683c7e8f8
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    enabled: false
+    group: Employee
+    is_required: false
+    is_unique: false
+    key: <REDACTED>
+    label: Departement
+    managed: goauthentik.io/object-attrs/user/employee/department
+    object_type: authentik Core | User
+    regex: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 3e1a7343-a1df-41d4-a127-c4883d43abf2
+  model: authentik_core.objectattribute
+  permissions: []
+  state: present
+- attrs:
+    name: authentik Internal JWT Certificate
+  conditions: []
+  identifiers:
+    pk: d4ca456a-050c-4333-b890-58ce16e2a898
+  model: authentik_crypto.certificatekeypair
+  permissions: []
+  state: present
+- attrs:
+    name: authentik Self-signed Certificate
+  conditions: []
+  identifiers:
+    pk: 5613c54c-4439-4658-ac08-acffe0865289
+  model: authentik_crypto.certificatekeypair
+  permissions: []
+  state: present
+- attrs:
+    email_subject_prefix: 'authentik Notification: '
+    email_template: email/event_notification.html
+    mode: email
+    name: default-email-transport
+    send_once: false
+    webhook_ca: null
+    webhook_mapping_body: null
+    webhook_mapping_headers: null
+    webhook_url: ''
+  conditions: []
+  identifiers:
+    pk: a3a8ae1b-a47c-4e75-a1f1-e4aea31fa660
+  model: authentik_events.notificationtransport
+  permissions: []
+  state: present
+- attrs:
+    email_subject_prefix: 'authentik Notification: '
+    email_template: email/event_notification.html
+    mode: local
+    name: default-local-transport
+    send_once: false
+    webhook_ca: null
+    webhook_mapping_body: null
+    webhook_mapping_headers: null
+    webhook_url: ''
+  conditions: []
+  identifiers:
+    pk: ffd4e8fd-95df-476e-a877-b23e9983b163
+  model: authentik_events.notificationtransport
+  permissions: []
+  state: present
+- attrs:
+    destination_event_user: false
+    destination_group: null
+    name: default-notify-configuration-error
+    severity: alert
+    transports:
+    - a3a8ae1b-a47c-4e75-a1f1-e4aea31fa660
+    - ffd4e8fd-95df-476e-a877-b23e9983b163
+  conditions: []
+  identifiers:
+    pk: 612dfa8a-e1d8-4185-a0a2-5ac5079b3ede
+  model: authentik_events.notificationrule
+  permissions: []
+  state: present
+- attrs:
+    destination_event_user: false
+    destination_group: null
+    name: default-notify-configuration-warning
+    severity: warning
+    transports:
+    - a3a8ae1b-a47c-4e75-a1f1-e4aea31fa660
+    - ffd4e8fd-95df-476e-a877-b23e9983b163
+  conditions: []
+  identifiers:
+    pk: db7d17f5-6b6e-463b-80c2-0d04fe4d6bdd
+  model: authentik_events.notificationrule
+  permissions: []
+  state: present
+- attrs:
+    destination_event_user: false
+    destination_group: null
+    name: default-notify-update
+    severity: alert
+    transports:
+    - a3a8ae1b-a47c-4e75-a1f1-e4aea31fa660
+    - ffd4e8fd-95df-476e-a877-b23e9983b163
+  conditions: []
+  identifiers:
+    pk: ce81e48a-9238-47af-9839-12c1adc01e9a
+  model: authentik_events.notificationrule
+  permissions: []
+  state: present
+- attrs:
+    destination_event_user: false
+    destination_group: null
+    name: default-notify-exception
+    severity: alert
+    transports:
+    - a3a8ae1b-a47c-4e75-a1f1-e4aea31fa660
+    - ffd4e8fd-95df-476e-a877-b23e9983b163
+  conditions: []
+  identifiers:
+    pk: 767e4d3c-5d91-4c49-b355-ad5ba3d3005c
+  model: authentik_events.notificationrule
+  permissions: []
+  state: present
+- attrs:
+    authentication: none
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: enrollment
+    layout: stacked
+    name: Welcome to authentik! Please select a username.
+    policy_engine_mode: any
+    slug: default-source-enrollment
+    title: Welcome to authentik! Please select a username.
+  conditions: []
+  identifiers:
+    pk: 546b6841-4acc-4e7d-bdd2-2c2cd436f20f
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_superuser
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: default-oobe-setup
+    policy_engine_mode: any
+    slug: initial-setup
+    title: Welcome to authentik!
+  conditions: []
+  identifiers:
+    pk: 75acb5f7-bf1d-4597-862f-d26d50fda3a6
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: none
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: invalidation
+    layout: stacked
+    name: Logged out of application
+    policy_engine_mode: any
+    slug: default-provider-invalidation-flow
+    title: You've logged out of %(app)s.
+  conditions: []
+  identifiers:
+    pk: bdcb6e42-7812-4a9f-859b-778e8c8f84b8
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: default-authenticator-webauthn-setup
+    policy_engine_mode: any
+    slug: default-authenticator-webauthn-setup
+    title: Setup WebAuthn
+  conditions: []
+  identifiers:
+    pk: 4f6432bd-b575-4613-a854-5b0ad15e2956
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: authorization
+    layout: stacked
+    name: Authorize Application
+    policy_engine_mode: any
+    slug: default-provider-authorization-explicit-consent
+    title: Redirecting to %(app)s
+  conditions: []
+  identifiers:
+    pk: a2cbec2f-3d40-46c6-ace0-1a4f9f25c2a7
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: authorization
+    layout: stacked
+    name: Authorize Application
+    policy_engine_mode: any
+    slug: default-provider-authorization-implicit-consent
+    title: Redirecting to %(app)s
+  conditions: []
+  identifiers:
+    pk: 7d002ec7-5b13-4908-9da1-09bac605973e
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: default-authenticator-totp-setup
+    policy_engine_mode: any
+    slug: default-authenticator-totp-setup
+    title: Set up Two-Factor authentication
+  conditions: []
+  identifiers:
+    pk: 89033b70-b98d-4870-8290-470da4ae4841
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: Change Password
+    policy_engine_mode: any
+    slug: default-password-change
+    title: Change password
+  conditions: []
+  identifiers:
+    pk: ee7f2f35-f1fa-407d-87c8-51606cf0927a
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: none
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: Pre-Authentication
+    policy_engine_mode: any
+    slug: default-source-pre-authentication
+    title: Pre-authentication
+  conditions: []
+  identifiers:
+    pk: fcd7c7e4-a5f4-4eed-be4f-3a8faf81c6db
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: none
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: authentication
+    layout: stacked
+    name: Welcome to authentik!
+    policy_engine_mode: any
+    slug: default-authentication-flow
+    title: Welcome to authentik!
+  conditions: []
+  identifiers:
+    pk: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_unauthenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: authentication
+    layout: stacked
+    name: Welcome to authentik!
+    policy_engine_mode: any
+    slug: default-source-authentication
+    title: Welcome to authentik!
+  conditions: []
+  identifiers:
+    pk: c9b6cdc4-5a7a-43ca-b666-08e31a192574
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: default-authenticator-static-setup
+    policy_engine_mode: any
+    slug: default-authenticator-static-setup
+    title: Setup Static OTP Tokens
+  conditions: []
+  identifiers:
+    pk: e0e56155-d51c-4bc6-b0bc-8a8c46180047
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: none
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: invalidation
+    layout: stacked
+    name: Logout
+    policy_engine_mode: any
+    slug: default-invalidation-flow
+    title: Default Invalidation Flow
+  conditions: []
+  identifiers:
+    pk: 0c3b6615-8363-412a-8fb7-dc89ef8455bc
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: User settings
+    policy_engine_mode: any
+    slug: default-user-settings-flow
+    title: Update your info
+  conditions: []
+  identifiers:
+    pk: 3c5abbaf-cfba-47aa-8a7c-139f2d9f4f24
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    authentication: require_authenticated
+    background: ''
+    compatibility_mode: false
+    denied_action: message_continue
+    designation: stage_configuration
+    layout: stacked
+    name: Request access
+    policy_engine_mode: any
+    slug: default-request
+    title: Request access
+  conditions: []
+  identifiers:
+    pk: 23f3cfa7-5941-489d-b7b7-37d011bf0562
+  model: authentik_flows.flow
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 977f89ce-8e77-441f-b3a9-e1f18b7f28c4
+    target: 0c3b6615-8363-412a-8fb7-dc89ef8455bc
+  conditions: []
+  identifiers:
+    pk: ddbf33c0-a4ac-4025-99d9-5e5e893ad0e1
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 20
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 03eeb6b2-e77b-4e19-b7ef-d51325d51c71
+    target: 3c5abbaf-cfba-47aa-8a7c-139f2d9f4f24
+  conditions: []
+  identifiers:
+    pk: d9bc7d80-3731-42ee-b10d-1f6fc6ecc9e5
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 100
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 06fa1f5c-fdae-4a04-a723-e0d140701d74
+    target: 3c5abbaf-cfba-47aa-8a7c-139f2d9f4f24
+  conditions: []
+  identifiers:
+    pk: 25a43316-11b0-4358-83f0-d1b344d46b36
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 698d79f4-d039-4f0c-badd-ead1304f4469
+    target: 4f6432bd-b575-4613-a854-5b0ad15e2956
+  conditions: []
+  identifiers:
+    pk: ba46a2bd-97a7-4a37-882e-689da3ad218e
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 2b9f61b3-adbb-4d91-9cb2-320416ce6ad6
+    target: 546b6841-4acc-4e7d-bdd2-2c2cd436f20f
+  conditions: []
+  identifiers:
+    pk: 59b3df60-04e7-42b8-a20f-5d89243c8fbd
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 1
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 6e228291-dba5-4da3-91b0-70b4a9ea91fb
+    target: 546b6841-4acc-4e7d-bdd2-2c2cd436f20f
+  conditions: []
+  identifiers:
+    pk: 9ad8e85e-526e-42a1-907c-247423d80fdb
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 2
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 3977c67b-91ed-4ea7-b0a2-f645d97d75a9
+    target: 546b6841-4acc-4e7d-bdd2-2c2cd436f20f
+  conditions: []
+  identifiers:
+    pk: b6e50f06-c2aa-4d2a-b043-96877763ed71
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: true
+    invalid_response_action: retry
+    order: 10
+    policy_engine_mode: any
+    re_evaluate_policies: false
+    stage: 7ff94aac-1607-4fc4-bbe3-bdbdb355e1df
+    target: 75acb5f7-bf1d-4597-862f-d26d50fda3a6
+  conditions: []
+  identifiers:
+    pk: 6af7dfb8-619a-4ac2-b1f1-87886781430e
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 20
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 2f8cc5ad-08cf-4a1d-89fc-fd47d703a87f
+    target: 75acb5f7-bf1d-4597-862f-d26d50fda3a6
+  conditions: []
+  identifiers:
+    pk: 7fbdb637-8170-439d-a4dc-057de5df235a
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: true
+    invalid_response_action: retry
+    order: 100
+    policy_engine_mode: any
+    re_evaluate_policies: false
+    stage: 3d7c6301-56f8-4dc4-bf17-98cfb584dc06
+    target: 75acb5f7-bf1d-4597-862f-d26d50fda3a6
+  conditions: []
+  identifiers:
+    pk: be4945b3-82dd-44e8-91af-545510d7d6ab
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 7d122253-aa89-4b8f-9b34-c84a36dfbbcf
+    target: 89033b70-b98d-4870-8290-470da4ae4841
+  conditions: []
+  identifiers:
+    pk: fa150fc4-4bb7-45cd-8124-7477d74fe9ea
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: b4424ed6-3882-47e4-a955-40a657e0e92b
+    target: a2cbec2f-3d40-46c6-ace0-1a4f9f25c2a7
+  conditions: []
+  identifiers:
+    pk: 72de6527-8c46-42f3-9778-b318100c3b89
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: ea987478-98f2-4a43-8fbd-f920b30e1de7
+    target: c9b6cdc4-5a7a-43ca-b666-08e31a192574
+  conditions: []
+  identifiers:
+    pk: 2e939103-507f-4b88-90d5-fe6527a54da1
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 5a52fc51-ffb4-40ff-890e-ab948ea4dbf6
+    target: e0e56155-d51c-4bc6-b0bc-8a8c46180047
+  conditions: []
+  identifiers:
+    pk: be51b54c-5a92-42c4-bc91-aaa7882e2a5d
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 10
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 51a2dbf7-a19b-4c47-a9b2-fddbe2559a79
+    target: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+  conditions: []
+  identifiers:
+    pk: 67b5355c-8181-4fe3-a412-5b4c2e3e3714
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 20
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 9914f0fe-a690-4e9f-9acd-5a15df87a28a
+    target: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+  conditions: []
+  identifiers:
+    pk: acad57a6-25c7-431c-8aa3-d9885e3a20b4
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 30
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 820dec87-1a3c-4266-af4d-4dc85d518ef7
+    target: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+  conditions: []
+  identifiers:
+    pk: 01ac94ea-e639-45e7-b0f4-78d7f02ec39a
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 100
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 3d7c6301-56f8-4dc4-bf17-98cfb584dc06
+    target: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+  conditions: []
+  identifiers:
+    pk: a576ec31-8806-431c-9cd4-41eeec2880c0
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 0
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 5bcdffd7-1375-48c4-bc30-0c2c7a2f0a8a
+    target: ee7f2f35-f1fa-407d-87c8-51606cf0927a
+  conditions: []
+  identifiers:
+    pk: ff35d6a1-22a6-478d-a797-f16efe70fdc1
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    evaluate_on_plan: false
+    invalid_response_action: retry
+    order: 1
+    policy_engine_mode: any
+    re_evaluate_policies: true
+    stage: 2f8cc5ad-08cf-4a1d-89fc-fd47d703a87f
+    target: ee7f2f35-f1fa-407d-87c8-51606cf0927a
+  conditions: []
+  identifiers:
+    pk: 66a0b670-e581-43ee-ace9-404f8b3b762c
+  model: authentik_flows.flowstagebinding
+  permissions: []
+  state: present
+- attrs:
+    local: true
+    name: Local Docker connection
+    tls_authentication: null
+    tls_verification: null
+    url: /var/run/docker.sock
+  conditions: []
+  identifiers:
+    pk: af02922d-b1e5-40cd-8c24-5948e141d623
+  model: authentik_outposts.dockerserviceconnection
+  permissions: []
+  state: present
+- attrs:
+    config:
+      authentik_host: https://auth.mystral.internal/
+      authentik_host_browser: ''
+      authentik_host_insecure: false
+      container_image: null
+      docker_labels: null
+      docker_map_ports: true
+      docker_network: null
+      kubernetes_disable_x509_strict: false
+      kubernetes_disabled_components: []
+      kubernetes_httproute_annotations: {}
+      kubernetes_httproute_parent_refs: []
+      kubernetes_image_pull_secrets: <REDACTED>
+      kubernetes_ingress_annotations: {}
+      kubernetes_ingress_class_name: null
+      kubernetes_ingress_path_type: null
+      kubernetes_ingress_secret_name: <REDACTED>
+      kubernetes_json_patches: null
+      kubernetes_namespace: default
+      kubernetes_replicas: 1
+      kubernetes_service_type: ClusterIP
+      log_level: info
+      object_naming_template: ak-outpost-%(name)s
+      refresh_interval: minutes=5
+    managed: null
+    name: ldap-outpost
+    providers:
+    - 3
+    service_connection: null
+    type: ldap
+  conditions: []
+  identifiers:
+    pk: cf4a4569-cc1e-4010-b7bb-a67b791f06ca
+  model: authentik_outposts.outpost
+  permissions: []
+  state: present
+- attrs:
+    config:
+      authentik_host: https://auth.mystral.internal
+      authentik_host_browser: ''
+      authentik_host_insecure: false
+      container_image: null
+      docker_labels: null
+      docker_map_ports: true
+      docker_network: null
+      kubernetes_disable_x509_strict: false
+      kubernetes_disabled_components: []
+      kubernetes_httproute_annotations: {}
+      kubernetes_httproute_parent_refs: []
+      kubernetes_image_pull_secrets: <REDACTED>
+      kubernetes_ingress_annotations: {}
+      kubernetes_ingress_class_name: null
+      kubernetes_ingress_path_type: null
+      kubernetes_ingress_secret_name: <REDACTED>
+      kubernetes_json_patches: null
+      kubernetes_namespace: default
+      kubernetes_replicas: 1
+      kubernetes_service_type: ClusterIP
+      log_level: info
+      object_naming_template: ak-outpost-%(name)s
+      refresh_interval: minutes=5
+    managed: goauthentik.io/outposts/embedded
+    name: authentik Embedded Outpost
+    providers: []
+    service_connection: null
+    type: proxy
+  conditions: []
+  identifiers:
+    pk: 37615ff2-9436-4c2d-98e9-6744017f0d1c
+  model: authentik_outposts.outpost
+  permissions: []
+  state: present
+- attrs:
+    action: configuration_error
+    app: null
+    client_ip: null
+    execution_logging: false
+    model: null
+    name: default-match-configuration-error
+    query: null
+  conditions: []
+  identifiers:
+    pk: 07630149-5e0f-4e83-9a37-1bd464f9500a
+  model: authentik_policies_event_matcher.eventmatcherpolicy
+  permissions: []
+  state: present
+- attrs:
+    action: configuration_warning
+    app: null
+    client_ip: null
+    execution_logging: false
+    model: null
+    name: default-match-configuration-warning
+    query: null
+  conditions: []
+  identifiers:
+    pk: fae78c13-cb3e-4f1a-9eee-7232e90fcce7
+  model: authentik_policies_event_matcher.eventmatcherpolicy
+  permissions: []
+  state: present
+- attrs:
+    action: update_available
+    app: null
+    client_ip: null
+    execution_logging: false
+    model: null
+    name: default-match-update
+    query: null
+  conditions: []
+  identifiers:
+    pk: 36e8745f-d6e5-4ba9-80d6-cb3dc90eed12
+  model: authentik_policies_event_matcher.eventmatcherpolicy
+  permissions: []
+  state: present
+- attrs:
+    action: policy_exception
+    app: null
+    client_ip: null
+    execution_logging: false
+    model: null
+    name: default-match-policy-exception
+    query: null
+  conditions: []
+  identifiers:
+    pk: 345fa126-6359-4ad1-8697-68f8ca5b1695
+  model: authentik_policies_event_matcher.eventmatcherpolicy
+  permissions: []
+  state: present
+- attrs:
+    action: property_mapping_exception
+    app: null
+    client_ip: null
+    execution_logging: false
+    model: null
+    name: default-match-property-mapping-exception
+    query: null
+  conditions: []
+  identifiers:
+    pk: bd3c8e7e-9108-4aa4-b287-09aea6a1805e
+  model: authentik_policies_event_matcher.eventmatcherpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: '# This policy sets the user for the currently running flow
+
+      # by injecting "pending_user"
+
+      akadmin = ak_user_by(username="akadmin")
+
+      context["flow_plan"].context["pending_user"] = akadmin
+
+      return True'
+    name: default-oobe-prefill-user
+  conditions: []
+  identifiers:
+    pk: 850cdf3d-7a3d-4d54-aec3-74c06bf0d700
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: '# This policy ensures that this flow can only be used when the user
+
+      # is in a SSO Flow (meaning they come from an external IdP)
+
+      return ak_is_sso_flow'
+    name: default-source-authentication-if-sso
+  conditions: []
+  identifiers:
+    pk: 64959f63-4780-40eb-8a80-08a4eb1803b3
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: "flow_plan = request.context.get(\"flow_plan\")\nif not flow_plan:\n\
+      \    return True\n# If the user does not have a backend attached to it, they\
+      \ haven't\n# been authenticated yet and we need the password stage\nreturn not\
+      \ hasattr(flow_plan.context.get(\"pending_user\"), \"backend\")"
+    name: default-authentication-flow-password-stage
+  conditions: []
+  identifiers:
+    pk: dc561990-dc0c-4527-b87e-5326756edfe4
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: "flow_plan = request.context.get(\"flow_plan\")\nif not flow_plan:\n\
+      \    return True\n# if the authentication method is webauthn (passwordless),\
+      \ then we skip the authenticator\n# validation stage by returning false (true\
+      \ will execute the stage)\nreturn not (flow_plan.context.get(\"auth_method\"\
+      ) == \"auth_webauthn_pwl\")"
+    name: default-authentication-flow-authenticator-validate-stage
+  conditions: []
+  identifiers:
+    pk: 54fa438a-2311-43da-8d67-88a8953f5682
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: "from authentik.core.models import (\n    USER_ATTRIBUTE_CHANGE_EMAIL,\n\
+      \    USER_ATTRIBUTE_CHANGE_NAME,\n    USER_ATTRIBUTE_CHANGE_USERNAME\n)\nprompt_data\
+      \ = request.context.get(\"prompt_data\")\n\nif not request.user.group_attributes(request.http_request).get(\n\
+      \    USER_ATTRIBUTE_CHANGE_EMAIL, request.http_request.tenant.default_user_change_email\n\
+      ):\n    if prompt_data.get(\"email\") != request.user.email:\n        ak_message(\"\
+      Not allowed to change email address.\")\n        return False\n\nif not request.user.group_attributes(request.http_request).get(\n\
+      \    USER_ATTRIBUTE_CHANGE_NAME, request.http_request.tenant.default_user_change_name\n\
+      ):\n    if prompt_data.get(\"name\") != request.user.name:\n        ak_message(\"\
+      Not allowed to change name.\")\n        return False\n\nif not request.user.group_attributes(request.http_request).get(\n\
+      \    USER_ATTRIBUTE_CHANGE_USERNAME, request.http_request.tenant.default_user_change_username\n\
+      ):\n    if prompt_data.get(\"username\") != request.user.username:\n       \
+      \ ak_message(\"Not allowed to change username.\")\n        return False\n\n\
+      return True"
+    name: default-user-settings-authorization
+  conditions: []
+  identifiers:
+    pk: db7a1351-aacc-429b-8a0b-64b77712de54
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: "# This policy ensures that the setup flow can only be\n# executed\
+      \ when the admin user doesn't have a password set\nakadmin = ak_user_by(username=\"\
+      akadmin\")\n# Ensure flow was started correctly\nstarted_by = context.get(\"\
+      goauthentik.io/core/setup/started-by\")\nif started_by != \"setup\":\n    setup_url\
+      \ = request.http_request.build_absolute_uri(\"/\")\n    ak_message(f\"Access\
+      \ the authentik setup by navigating to {setup_url}\")\n    return False\nreturn\
+      \ akadmin is None or not akadmin.has_usable_password()"
+    name: default-oobe-password-usable
+  conditions: []
+  identifiers:
+    pk: a56ccb41-b439-49fe-a787-42ae37663684
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: "from django.core.exceptions import ValidationError\nfrom authentik.tenants.models\
+      \ import Tenant\nfrom authentik.tenants.utils import normalize_base_url\n\n\
+      base_url = normalize_base_url((request.context.get(\"prompt_data\") or {}).get(\"\
+      base_url\"))\nif not base_url:\n    return True\ntry:\n    Tenant._meta.get_field(\"\
+      base_url\").run_validators(base_url)\nexcept ValidationError as exc:\n    ak_message(exc.messages[0])\n\
+      \    return False\nreturn True"
+    name: default-oobe-base-url-valid
+  conditions: []
+  identifiers:
+    pk: 9dbb1f6c-1863-4807-9ff0-cc39cfe9a85b
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: '# Check if we''''ve not been given a username by the external IdP
+
+      # and trigger the enrollment flow
+
+      return ''username'' not in context.get(''prompt_data'', {})'
+    name: default-source-enrollment-if-username
+  conditions: []
+  identifiers:
+    pk: 0d46e008-14da-4dc7-9d6f-fa7eb4e99a2e
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    execution_logging: false
+    expression: '# This policy ensures that this flow can only be used when the user
+
+      # is in a SSO Flow (meaning they come from an external IdP)
+
+      return ak_is_sso_flow'
+    name: default-source-enrollment-if-sso
+  conditions: []
+  identifiers:
+    pk: 216d95af-8d54-4996-acd6-c51b95a5eb3a
+  model: authentik_policies_expression.expressionpolicy
+  permissions: []
+  state: present
+- attrs:
+    amount_digits: 0
+    amount_lowercase: 0
+    amount_symbols: 0
+    amount_uppercase: 0
+    check_have_i_been_pwned: false
+    check_static_rules: true
+    check_zxcvbn: true
+    error_message: Password needs to be 8 characters or longer.
+    execution_logging: false
+    hibp_allowed_count: 0
+    length_min: 8
+    name: default-password-change-password-policy
+    password_field: <REDACTED>
+    symbol_charset: '!\"#$%&''()*+,-./:;<=>?@[\]^_`{|}~ '
+    zxcvbn_score_threshold: 2
+  conditions: []
+  identifiers:
+    pk: ec68d67a-e3dc-4ae4-a2e2-28ed87adddb0
+  model: authentik_policies_password.passwordpolicy
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: null
+    target: e3790afb-5d0b-4f9c-a513-dd1a1f5b9886
+    timeout: 30
+    user: 12
+  conditions: []
+  identifiers:
+    pk: 13dc3283-6a40-4065-a1b9-49f7193eaefe
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+    negate: false
+    order: 0
+    policy: null
+    target: e3790afb-5d0b-4f9c-a513-dd1a1f5b9886
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: c003b35a-1194-4c24-bb00-943eebd9e3b6
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: 4c8ffac7-cd56-41a5-9432-89768d3ba6c6
+    negate: false
+    order: 0
+    policy: null
+    target: 4e09c766-f8f4-4391-a8a5-555715090194
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: d357bf98-81a8-4743-9d3e-e97b8ba61529
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: d7e24355-bdaf-4796-afea-8f9d9948bb89
+    negate: false
+    order: 0
+    policy: null
+    target: 4e09c766-f8f4-4391-a8a5-555715090194
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: a1e2c18e-4efa-4307-b776-d78f9a38638d
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: d7e24355-bdaf-4796-afea-8f9d9948bb89
+    negate: false
+    order: 1
+    policy: null
+    target: e3790afb-5d0b-4f9c-a513-dd1a1f5b9886
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: f22fb99e-4379-4c28-ad97-af32f996eaa2
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: a56ccb41-b439-49fe-a787-42ae37663684
+    target: 75acb5f7-bf1d-4597-862f-d26d50fda3a6
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: c8b22c7c-2c5e-493a-b424-344ca2c7746d
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 850cdf3d-7a3d-4d54-aec3-74c06bf0d700
+    target: 7fbdb637-8170-439d-a4dc-057de5df235a
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: e0c2e1df-955f-4139-a256-15f6fd16a7d4
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 216d95af-8d54-4996-acd6-c51b95a5eb3a
+    target: 546b6841-4acc-4e7d-bdd2-2c2cd436f20f
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: edae088b-12cb-4099-a9cd-218045580b30
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 0d46e008-14da-4dc7-9d6f-fa7eb4e99a2e
+    target: 59b3df60-04e7-42b8-a20f-5d89243c8fbd
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: b2074593-f597-47b3-99a9-5a4a936d7587
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 07630149-5e0f-4e83-9a37-1bd464f9500a
+    target: 612dfa8a-e1d8-4185-a0a2-5ac5079b3ede
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 0d03e84b-93d3-4177-9ba7-51d622a7b58b
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: fae78c13-cb3e-4f1a-9eee-7232e90fcce7
+    target: db7d17f5-6b6e-463b-80c2-0d04fe4d6bdd
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 67f43d8e-b7f7-407d-8060-4816d34c9fba
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 36e8745f-d6e5-4ba9-80d6-cb3dc90eed12
+    target: ce81e48a-9238-47af-9839-12c1adc01e9a
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 68faffb1-efd4-491a-ab0e-a98fb603dcab
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 345fa126-6359-4ad1-8697-68f8ca5b1695
+    target: 767e4d3c-5d91-4c49-b355-ad5ba3d3005c
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 60af9d71-52a8-4cec-b1c0-2f468b9daec4
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 1
+    policy: bd3c8e7e-9108-4aa4-b287-09aea6a1805e
+    target: 767e4d3c-5d91-4c49-b355-ad5ba3d3005c
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: d1666895-4859-4a6c-9867-8541cb8656c3
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: false
+    group: null
+    negate: false
+    order: 0
+    policy: 64959f63-4780-40eb-8a80-08a4eb1803b3
+    target: c9b6cdc4-5a7a-43ca-b666-08e31a192574
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 2b9ed2ae-a0d8-4481-84e7-68646df29d37
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: true
+    group: null
+    negate: false
+    order: 10
+    policy: dc561990-dc0c-4527-b87e-5326756edfe4
+    target: acad57a6-25c7-431c-8aa3-d9885e3a20b4
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 4cb91f66-08bc-4785-a033-f3ba395fb453
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    enabled: true
+    failure_result: true
+    group: null
+    negate: false
+    order: 10
+    policy: 54fa438a-2311-43da-8d67-88a8953f5682
+    target: 01ac94ea-e639-45e7-b0f4-78d7f02ec39a
+    timeout: 30
+    user: null
+  conditions: []
+  identifiers:
+    pk: 8ed4028a-6ff4-40c4-b444-38c260d683a7
+  model: authentik_policies.policybinding
+  permissions: []
+  state: present
+- attrs:
+    authentication_flow: null
+    authorization_flow: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+    base_dn: dc=mystral,dc=internal
+    bind_mode: direct
+    certificate: null
+    gid_start_number: 4000
+    invalidation_flow: 0c3b6615-8363-412a-8fb7-dc89ef8455bc
+    mfa_support: true
+    name: Provider for LDAP
+    property_mappings: []
+    search_mode: direct
+    tls_server_name: ''
+    uid_start_number: 2000
+  conditions: []
+  identifiers:
+    pk: 3
+  model: authentik_providers_ldap.ldapprovider
+  permissions: []
+  state: present
+- attrs:
+    description: ''
+    expression: '# This scope is required by the OpenID-spec, and must as such exist
+      in authentik.
+
+      # The scope by itself does not grant any information
+
+      return {}'
+    managed: goauthentik.io/providers/oauth2/scope-openid
+    name: 'authentik default OAuth Mapping: OpenID ''openid'''
+    scope_name: openid
+  conditions: []
+  identifiers:
+    pk: 60b61035-22a1-4a0f-8490-ad3e72374a78
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: Email address
+    expression: "return {\n    \"email\": request.user.email,\n    \"email_verified\"\
+      : False\n}"
+    managed: goauthentik.io/providers/oauth2/scope-email
+    name: 'authentik default OAuth Mapping: OpenID ''email'''
+    scope_name: email
+  conditions: []
+  identifiers:
+    pk: d1d3681d-e0ab-492d-899f-2cde0e5ff0e6
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: General Profile Information
+    expression: "avatar = request.user.avatar\nreturn delete_none_values({\n    \"\
+      name\": request.user.name,\n    \"given_name\": ak_obj_attr(request.user, \"\
+      given_name\", \"name\"),\n    \"family_name\": ak_obj_attr(request.user, \"\
+      family_name\"),\n    \"preferred_username\": request.user.username,\n    \"\
+      nickname\": request.user.username,\n    \"groups\": [group.name for group in\
+      \ request.user.groups.all()],\n    # Only expose URL-based avatars: generated\
+      \ avatars are inline base64\n    # SVG data URIs, which would bloat the ID/access\
+      \ token for every\n    # user without a real avatar URL (OIDC expects a URL\
+      \ here).\n    \"picture\": avatar if avatar and not avatar.startswith(\"data:\"\
+      ) else None,\n})"
+    managed: goauthentik.io/providers/oauth2/scope-profile
+    name: 'authentik default OAuth Mapping: OpenID ''profile'''
+    scope_name: profile
+  conditions: []
+  identifiers:
+    pk: 2c7d4358-f308-4c7f-8fd7-af4ea24aefab
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: Application entitlements
+    expression: "entitlements = [entitlement.name for entitlement in request.user.app_entitlements(provider.application)]\n\
+      return {\n    \"entitlements\": entitlements,\n    \"roles\": entitlements,\n\
+      }"
+    managed: goauthentik.io/providers/oauth2/scope-entitlements
+    name: 'authentik default OAuth Mapping: Application Entitlements'
+    scope_name: entitlements
+  conditions: []
+  identifiers:
+    pk: ef626a31-c2de-4ae7-ac76-8bba419a3e30
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: Access to request new tokens without interaction
+    expression: '# This scope grants the application a refresh token that can be used
+      to refresh user data
+
+      # and let the application access authentik without the users interaction
+
+      return {}'
+    managed: goauthentik.io/providers/oauth2/scope-offline_access
+    name: 'authentik default OAuth Mapping: OpenID ''offline_access'''
+    scope_name: offline_access
+  conditions: []
+  identifiers:
+    pk: bdf824ce-5310-41c2-b2bc-de741ee20a00
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: authentik API Access on behalf of your user
+    expression: '# This scope grants the application the ability to access the authentik
+      API
+
+      # on behalf of the authorizing user
+
+      return {}'
+    managed: goauthentik.io/providers/oauth2/scope-authentik_api
+    name: 'authentik default OAuth Mapping: authentik API access'
+    scope_name: goauthentik.io/api
+  conditions: []
+  identifiers:
+    pk: cc441f3b-92ac-4c37-8978-0e00d38fdc93
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: authentik Dynamic Client Registration (RFC 7591)
+    expression: '# This scope grants the application the ability to register new
+
+      # OAuth2 clients via Dynamic Client Registration (RFC 7591)
+
+      return {}'
+    managed: goauthentik.io/providers/oauth2/scope-dcr
+    name: 'authentik default OAuth Mapping: authentik Dynamic Client Registration'
+    scope_name: goauthentik.io/oidc/dcr
+  conditions: []
+  identifiers:
+    pk: da10dea0-71a7-4cc8-ac2c-5589308447ef
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: Request a key-bound ID Token (OpenID Connect Key Binding)
+    expression: return {}
+    managed: goauthentik.io/providers/oauth2/scope-bound_key
+    name: 'authentik default OAuth Mapping: OpenID ''bound_key'''
+    scope_name: bound_key
+  conditions: []
+  identifiers:
+    pk: 6860cf2a-d1a4-4f05-a64a-d97eb0353a59
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: authentik Proxy - User information
+    expression: "# This mapping is used by the authentik proxy. It passes extra user\
+      \ attributes,\n# which are used for example for the HTTP-Basic Authentication\
+      \ mapping.\nreturn {\n    \"ak_proxy\": {\n        \"user_attributes\": request.user.group_attributes(request),\n\
+      \        \"is_superuser\": request.user.is_superuser,\n    }\n}"
+    managed: goauthentik.io/providers/proxy/scope-proxy
+    name: 'authentik default OAuth Mapping: Proxy outpost'
+    scope_name: ak_proxy
+  conditions: []
+  identifiers:
+    pk: 7a2d2753-0c39-47fb-8e5c-1bc904bd4cb1
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    description: "Groupes de l'\xE9cole"
+    expression: "return {\n    \"school_groups\": [group.name for group in request.user.all_groups()],\n\
+      }"
+    managed: null
+    name: "OIDC - groupes \xE9cole"
+    scope_name: school
+  conditions: []
+  identifiers:
+    pk: 9c5d5011-6365-48ac-bbc0-253851009fde
+  model: authentik_providers_oauth2.scopemapping
+  permissions: []
+  state: present
+- attrs:
+    access_code_validity: minutes=1
+    access_token_validity: <REDACTED>
+    authentication_flow: null
+    authorization_flow: 7d002ec7-5b13-4908-9da1-09bac605973e
+    client_id: gw64Kac4u1GNu31SL36OiQHl1mC1uF1aUjEGDiCW
+    client_secret: <REDACTED>
+    client_type: confidential
+    encryption_key: <REDACTED>
+    grant_types:
+    - authorization_code
+    - implicit
+    - hybrid
+    - refresh_token
+    - client_credentials
+    - password
+    - urn:ietf:params:oauth:grant-type:device_code
+    - authorization_code
+    - implicit
+    - hybrid
+    - refresh_token
+    - client_credentials
+    - password
+    - urn:ietf:params:oauth:grant-type:device_code
+    include_claims_in_id_token: <REDACTED>
+    invalidation_flow: bdcb6e42-7812-4a9f-859b-778e8c8f84b8
+    issuer_mode: per_provider
+    jwt_federation_providers: []
+    jwt_federation_sources: []
+    logout_method: backchannel
+    logout_uri: ''
+    name: Provider for Grafana
+    property_mappings:
+    - 9c5d5011-6365-48ac-bbc0-253851009fde
+    - 60b61035-22a1-4a0f-8490-ad3e72374a78
+    - d1d3681d-e0ab-492d-899f-2cde0e5ff0e6
+    - 2c7d4358-f308-4c7f-8fd7-af4ea24aefab
+    redirect_uris:
+    - matching_mode: strict
+      redirect_uri_type: authorization
+      url: https://grafana.mystral.internal/login/generic_oauth
+    - matching_mode: strict
+      redirect_uri_type: authorization
+      url: https://grafana.mystral.internal/login/generic_oauth
+    refresh_token_threshold: <REDACTED>
+    refresh_token_validity: <REDACTED>
+    signing_key: <REDACTED>
+    sub_mode: hashed_user_id
+  conditions: []
+  identifiers:
+    pk: 5
+  model: authentik_providers_oauth2.oauth2provider
+  permissions: []
+  state: present
+- attrs:
+    expression: ''
+    managed: goauthentik.io/providers/rac/rdp-default
+    name: 'authentik default RAC Mapping: RDP Default settings'
+    static_settings:
+      enable-font-smoothing: 'true'
+      enable-wallpaper: 'true'
+      resize-method: display-update
+  conditions: []
+  identifiers:
+    pk: 282a17a8-c386-43ef-87b1-5e8d6753a54c
+  model: authentik_providers_rac.racpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: ''
+    managed: goauthentik.io/providers/rac/rdp-high-fidelity
+    name: 'authentik default RAC Mapping: RDP High Fidelity'
+    static_settings:
+      enable-desktop-composition: 'true'
+      enable-font-smoothing: 'true'
+      enable-full-window-drag: 'true'
+      enable-menu-animations: 'true'
+      enable-theming: 'true'
+      enable-wallpaper: 'true'
+  conditions: []
+  identifiers:
+    pk: adec57fa-2275-41a7-acc2-5983d0bade45
+  model: authentik_providers_rac.racpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: ''
+    managed: goauthentik.io/providers/rac/ssh-default
+    name: 'authentik default RAC Mapping: SSH Default settings'
+    static_settings:
+      terminal-type: xterm-256color
+  conditions: []
+  identifiers:
+    pk: 364da702-29eb-46d8-88d0-c4519c090f38
+  model: authentik_providers_rac.racpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.attributes.get('upn', request.user.email)
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/upn
+    name: 'authentik default SAML Mapping: UPN'
+    saml_name: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn
+  conditions: []
+  identifiers:
+    pk: e48c0230-ea9c-41a0-894f-8ff5fc66e599
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.name
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/name
+    name: 'authentik default SAML Mapping: Name'
+    saml_name: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name
+  conditions: []
+  identifiers:
+    pk: 698ceaa0-ab11-40f9-a12b-042cb8b4b199
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.email
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/email
+    name: 'authentik default SAML Mapping: Email'
+    saml_name: http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress
+  conditions: []
+  identifiers:
+    pk: 4775d976-aedb-4a72-8bdc-301edb398628
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.username
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/username
+    name: 'authentik default SAML Mapping: Username'
+    saml_name: http://schemas.goauthentik.io/2021/02/saml/username
+  conditions: []
+  identifiers:
+    pk: c365901c-e6a7-4ea5-ad9e-06a3358a85fb
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.pk
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/uid
+    name: 'authentik default SAML Mapping: User ID'
+    saml_name: http://schemas.goauthentik.io/2021/02/saml/uid
+  conditions: []
+  identifiers:
+    pk: 8e6a19df-c011-4497-873c-3d4556123604
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "for group in request.user.groups.all():\n    yield group.name"
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/groups
+    name: 'authentik default SAML Mapping: Groups'
+    saml_name: http://schemas.xmlsoap.org/claims/Group
+  conditions: []
+  identifiers:
+    pk: 2bf73a5a-1e28-44e5-930c-940592f2e9e0
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: return request.user.username
+    friendly_name: null
+    managed: goauthentik.io/providers/saml/ms-windowsaccountname
+    name: 'authentik default SAML Mapping: WindowsAccountname (Username)'
+    saml_name: http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname
+  conditions: []
+  identifiers:
+    pk: 862d1c7b-14fd-462a-aad3-12d506ce21ee
+  model: authentik_providers_saml.samlpropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "# Some implementations require givenName and familyName to be set\n\
+      givenName, familyName = request.user.name, \" \"\nformatted = request.user.name\
+      \ + \" \"\n# This default sets givenName to the name before the first space\n\
+      # and the remainder as family name\n# if the user's name has no space the givenName\
+      \ is the entire name\n# (this might cause issues with some SCIM implementations)\n\
+      if \" \" in request.user.name:\n    givenName, _, familyName = request.user.name.partition(\"\
+      \ \")\n    formatted = request.user.name\n\n# photos supports URLs to images,\
+      \ however authentik might return data URIs\navatar = request.user.avatar\nphotos\
+      \ = None\nif \"://\" in avatar:\n    photos = [{\"value\": avatar, \"type\"\
+      : \"photo\"}]\n\nlocale = request.user.locale()\nif locale == \"\":\n    locale\
+      \ = None\n\nemails = []\nif request.user.email != \"\":\n    emails = [{\n \
+      \       \"value\": request.user.email,\n        \"type\": \"other\",\n     \
+      \   \"primary\": True,\n    }]\nreturn {\n    \"userName\": request.user.username,\n\
+      \    \"name\": {\n        \"formatted\": formatted,\n        \"givenName\":\
+      \ ak_obj_attr(request.user, \"given_name\") or givenName,\n        \"familyName\"\
+      : ak_obj_attr(request.user, \"family_name\") or familyName,\n    },\n    \"\
+      displayName\": request.user.name,\n    \"photos\": photos,\n    \"locale\":\
+      \ locale,\n    \"active\": request.user.is_active,\n    \"emails\": emails,\n\
+      }"
+    managed: goauthentik.io/providers/scim/user
+    name: 'authentik default SCIM Mapping: User'
+  conditions: []
+  identifiers:
+    pk: 1c539583-ce72-4855-a680-c0c6d5cc2863
+  model: authentik_providers_scim.scimmapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"displayName\": group.name,\n}"
+    managed: goauthentik.io/providers/scim/group
+    name: 'authentik default SCIM Mapping: Group'
+  conditions: []
+  identifiers:
+    pk: e98c70c3-e54f-4d52-b7aa-812201c56bb1
+  model: authentik_providers_scim.scimmapping
+  permissions: []
+  state: present
+- attrs:
+    name: ak-managed-role--user-2
+  conditions: []
+  identifiers:
+    pk: eb62beed-cc56-4949-9169-747f3befec49
+  model: authentik_rbac.role
+  permissions: []
+  state: present
+- attrs:
+    name: authentik Agent-Users
+  conditions: []
+  identifiers:
+    pk: 93f43ca6-d204-4a19-9b4b-3032e5c5fc22
+  model: authentik_rbac.role
+  permissions: []
+  state: present
+- attrs:
+    name: authentik Read-only
+  conditions: []
+  identifiers:
+    pk: 874a5bd4-124e-4343-aa90-9d005d2acb11
+  model: authentik_rbac.role
+  permissions: []
+  state: present
+- attrs:
+    name: ldap-search
+  conditions: []
+  identifiers:
+    pk: 9b94b211-b290-4963-8bd7-f465bd70d928
+  model: authentik_rbac.role
+  permissions: []
+  state: present
+- attrs:
+    name: ak-managed-role--user-13
+  conditions: []
+  identifiers:
+    pk: b928ef65-3378-4b99-b4ce-d3ad9624ab95
+  model: authentik_rbac.role
+  permissions: []
+  state: present
+- attrs:
+    expression: "from authentik.core.models import USER_PATH_SERVICE_ACCOUNT, UserTypes\n\
+      \nlocalpart, _ = principal.rsplit(\"@\", 1)\nis_service_account = \"/\" in localpart\n\
+      attrs = {}\nif is_service_account:\n    attrs = {\n        \"type\": UserTypes.SERVICE_ACCOUNT,\n\
+      \        \"path\": USER_PATH_SERVICE_ACCOUNT,\n    }\nreturn attrs"
+    managed: goauthentik.io/sources/kerberos/user/default/multipart-principals-as-service-accounts
+    name: 'authentik default Kerberos User Mapping: Multipart principals as service
+      accounts'
+  conditions: []
+  identifiers:
+    pk: 6602dcb8-72ba-49c4-a0a2-822d4321c483
+  model: authentik_sources_kerberos.kerberossourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "localpart, realm = principal.rsplit(\"@\", 1)\nif realm.upper() !=\
+      \ source.realm.upper():\n    raise SkipObject\nreturn {}"
+    managed: goauthentik.io/sources/kerberos/user/default/ignore-other-realms
+    name: 'authentik default Kerberos User Mapping: Ignore other realms'
+  conditions: []
+  identifiers:
+    pk: 7feb832d-f948-4882-88ea-f76d4e38083e
+  model: authentik_sources_kerberos.kerberossourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "localpart, realm = principal.rsplit(\"@\", 1)\ndenied_prefixes =\
+      \ [\"kadmin/\", \"krbtgt/\", \"K/M\", \"WELLKNOWN/\", \"kiprop/\", \"changepw/\"\
+      ]\nfor prefix in denied_prefixes:\n    if localpart.lower().startswith(prefix.lower()):\n\
+      \        raise SkipObject\nreturn {}"
+    managed: goauthentik.io/sources/kerberos/user/default/ignore-system-principals
+    name: 'authentik default Kerberos User Mapping: Ignore system principals'
+  conditions: []
+  identifiers:
+    pk: ed2a8a13-9c93-4fcb-a8e0-aa5fcb5cfa12
+  model: authentik_sources_kerberos.kerberossourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "localpart, realm = principal.rsplit(\"@\", 1)\nreturn {\n    \"groups\"\
+      : [realm.upper()]\n}"
+    managed: goauthentik.io/sources/kerberos/user/realm-as-group
+    name: 'authentik default Kerberos User Mapping: Add realm as group'
+  conditions: []
+  identifiers:
+    pk: 7b58c760-5f49-4edd-9122-80196a5a6581
+  model: authentik_sources_kerberos.kerberossourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "path_elements = []\nfor pair in dn.split(\",\"):\n    attr, _, value\
+      \ = pair.partition(\"=\")\n    # Ignore elements from the Root DSE and the canonical\
+      \ name of the object\n    if attr.lower() in [\"cn\", \"dc\"]:\n        continue\n\
+      \    path_elements.append(value)\npath_elements.reverse()\n\npath = source.get_user_path()\n\
+      if len(path_elements) > 0:\n    path = f\"{path}/{'/'.join(path_elements)}\"\
+      \nreturn {\n    \"path\": path\n}"
+    managed: goauthentik.io/sources/ldap/default-dn-path
+    name: 'authentik default LDAP Mapping: DN to User Path'
+  conditions: []
+  identifiers:
+    pk: 1683d59f-936a-4775-9306-28a033f92482
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"name\": ldap.get(\"name\"),\n}"
+    managed: goauthentik.io/sources/ldap/default-name
+    name: 'authentik default LDAP Mapping: Name'
+  conditions: []
+  identifiers:
+    pk: efd11c32-4868-4f46-902f-23034df2e49d
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"email\": ldap.get(\"mail\"),\n}"
+    managed: goauthentik.io/sources/ldap/default-mail
+    name: 'authentik default LDAP Mapping: mail'
+  conditions: []
+  identifiers:
+    pk: dd3eac2d-bce9-48ce-9ecd-10d5636aaf5d
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"username\": ldap.get(\"sAMAccountName\"),\n}"
+    managed: goauthentik.io/sources/ldap/ms-samaccountname
+    name: 'authentik default Active Directory Mapping: sAMAccountName'
+  conditions: []
+  identifiers:
+    pk: 4e73fe9b-70b6-4477-8b62-e2c6bc9f42ca
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"attributes\": {\n        \"upn\": list_flatten(ldap.get(\"\
+      userPrincipalName\")),\n    },\n}"
+    managed: goauthentik.io/sources/ldap/ms-userprincipalname
+    name: 'authentik default Active Directory Mapping: userPrincipalName'
+  conditions: []
+  identifiers:
+    pk: fb38f756-ad5a-48ca-a0b0-7190102be9d5
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"attributes\": {\n        \"givenName\": list_flatten(ldap.get(\"\
+      givenName\")),\n    },\n}"
+    managed: goauthentik.io/sources/ldap/ms-givenName
+    name: 'authentik default Active Directory Mapping: givenName'
+  conditions: []
+  identifiers:
+    pk: b9399d69-b6f6-4658-8cd9-845b8a570e30
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"attributes\": {\n        \"sn\": list_flatten(ldap.get(\"\
+      sn\")),\n    },\n}"
+    managed: goauthentik.io/sources/ldap/ms-sn
+    name: 'authentik default Active Directory Mapping: sn'
+  conditions: []
+  identifiers:
+    pk: e4485991-5af5-4f49-91d8-336e6c20b2e6
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"username\": ldap.get(\"uid\"),\n}"
+    managed: goauthentik.io/sources/ldap/openldap-uid
+    name: 'authentik default OpenLDAP Mapping: uid'
+  conditions: []
+  identifiers:
+    pk: 9a7832e0-8730-491f-884e-809803c2db73
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "return {\n    \"name\": ldap.get(\"cn\"),\n}"
+    managed: goauthentik.io/sources/ldap/openldap-cn
+    name: 'authentik default OpenLDAP Mapping: cn'
+  conditions: []
+  identifiers:
+    pk: 9ddf87de-63ae-4c32-8c04-77dcd6264832
+  model: authentik_sources_ldap.ldapsourcepropertymapping
+  permissions: []
+  state: present
+- attrs:
+    configure_flow: e0e56155-d51c-4bc6-b0bc-8a8c46180047
+    friendly_name: Static tokens
+    name: default-authenticator-static-setup
+    token_count: <REDACTED>
+    token_length: <REDACTED>
+  conditions: []
+  identifiers:
+    pk: 5a52fc51-ffb4-40ff-890e-ab948ea4dbf6
+  model: authentik_stages_authenticator_static.authenticatorstaticstage
+  permissions: []
+  state: present
+- attrs:
+    configure_flow: 89033b70-b98d-4870-8290-470da4ae4841
+    digits: '6'
+    friendly_name: TOTP Device
+    name: default-authenticator-totp-setup
+  conditions: []
+  identifiers:
+    pk: 7d122253-aa89-4b8f-9b34-c84a36dfbbcf
+  model: authentik_stages_authenticator_totp.authenticatortotpstage
+  permissions: []
+  state: present
+- attrs:
+    configuration_stages: []
+    device_classes:
+    - static
+    - totp
+    - webauthn
+    - duo
+    - sms
+    - email
+    email_otp_throttling_factor: 1.0
+    last_auth_threshold: seconds=0
+    name: default-authentication-mfa-validation
+    not_configured_action: skip
+    sms_otp_throttling_factor: 1.0
+    static_otp_throttling_factor: 1.0
+    totp_otp_throttling_factor: 1.0
+    webauthn_allowed_device_types: []
+    webauthn_hints: []
+    webauthn_user_verification: preferred
+  conditions: []
+  identifiers:
+    pk: 820dec87-1a3c-4266-af4d-4dc85d518ef7
+  model: authentik_stages_authenticator_validate.authenticatorvalidatestage
+  permissions: []
+  state: present
+- attrs:
+    authenticator_attachment: null
+    configure_flow: 4f6432bd-b575-4613-a854-5b0ad15e2956
+    device_type_restrictions: []
+    friendly_name: WebAuthn device
+    hints: []
+    max_attempts: 0
+    name: default-authenticator-webauthn-setup
+    resident_key_requirement: <REDACTED>
+    user_verification: preferred
+  conditions: []
+  identifiers:
+    pk: 698d79f4-d039-4f0c-badd-ead1304f4469
+  model: authentik_stages_authenticator_webauthn.authenticatorwebauthnstage
+  permissions: []
+  state: present
+- attrs:
+    consent_expire_in: weeks=4
+    mode: expiring
+    name: default-provider-authorization-consent
+  conditions: []
+  identifiers:
+    pk: b4424ed6-3882-47e4-a955-40a657e0e92b
+  model: authentik_stages_consent.consentstage
+  permissions: []
+  state: present
+- attrs:
+    captcha_stage: null
+    case_insensitive_matching: true
+    enable_remember_me: false
+    enrollment_flow: null
+    name: default-authentication-identification
+    password_stage: <REDACTED>
+    passwordless_flow: <REDACTED>
+    pretend_user_exists: true
+    recovery_flow: null
+    show_matched_user: true
+    show_source_labels: false
+    sources: []
+    user_fields:
+    - email
+    - username
+    webauthn_stage: null
+  conditions: []
+  identifiers:
+    pk: 51a2dbf7-a19b-4c47-a9b2-fddbe2559a79
+  model: authentik_stages_identification.identificationstage
+  permissions: []
+  state: present
+- attrs:
+    allow_show_password: <REDACTED>
+    backends:
+    - authentik.core.auth.InbuiltBackend
+    - authentik.sources.kerberos.auth.KerberosBackend
+    - authentik.sources.ldap.auth.LDAPBackend
+    - authentik.core.auth.TokenBackend
+    configure_flow: ee7f2f35-f1fa-407d-87c8-51606cf0927a
+    failed_attempts_before_cancel: 5
+    name: default-authentication-password
+  conditions: []
+  identifiers:
+    pk: 9914f0fe-a690-4e9f-9acd-5a15df87a28a
+  model: authentik_stages_password.passwordstage
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: Welcome to authentik! Please set a password and email address for
+      the default admin user, akadmin.
+    initial_value_expression: false
+    label: oobe-header-text
+    name: initial-setup-field-header
+    order: 100
+    placeholder: ''
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: static
+  conditions: []
+  identifiers:
+    pk: 984c6f03-ef6b-4606-bba5-9284b574fbd9
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Email
+    name: initial-setup-field-email
+    order: 101
+    placeholder: Admin email
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: email
+  conditions: []
+  identifiers:
+    pk: 243ac665-d0c6-4721-ab83-b877938d1688
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Password
+    name: initial-setup-field-password
+    order: 300
+    placeholder: Password
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: password
+  conditions: []
+  identifiers:
+    pk: 6f8ee8a4-686a-4f6b-8183-9b848e8c2c39
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Password (repeat)
+    name: initial-setup-field-password-repeat
+    order: 301
+    placeholder: Password (repeat)
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: password
+  conditions: []
+  identifiers:
+    pk: b1763da9-b926-4fef-8c71-cd215978e182
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: return request.http_request.build_absolute_uri("/").rstrip("/")
+    initial_value_expression: true
+    label: Base URL
+    name: initial-setup-field-base-url
+    order: 400
+    placeholder: https://authentik.company
+    placeholder_expression: false
+    required: true
+    sub_text: Configure the base URL under which this authentik instance is reachable,
+      e.g. https://authentik.company. Do not include any path component (for example,
+      /authentik).
+    type: text
+  conditions: []
+  identifiers:
+    pk: 86561f60-62b6-4f44-b0f7-779587d8179a
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Password
+    name: default-password-change-field-password
+    order: 300
+    placeholder: Password
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: password
+  conditions: []
+  identifiers:
+    pk: d93c5c63-beac-43ad-bdb8-d65bb035ffd8
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Password (repeat)
+    name: default-password-change-field-password-repeat
+    order: 301
+    placeholder: Password (repeat)
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: password
+  conditions: []
+  identifiers:
+    pk: 2922535e-73e8-47d4-a775-ce75ca23a073
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: "try:\n    return user.username\nexcept:\n    return ''"
+    initial_value_expression: true
+    label: Username
+    name: default-user-settings-field-username
+    order: 200
+    placeholder: Username
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: username
+  conditions: []
+  identifiers:
+    pk: 36786c00-5f9b-492f-b9be-09c0a14d2554
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: "try:\n    return user.name\nexcept:\n    return ''"
+    initial_value_expression: true
+    label: Name
+    name: default-user-settings-field-name
+    order: 201
+    placeholder: Name
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: text
+  conditions: []
+  identifiers:
+    pk: 46ba4cfb-6348-4415-b850-13b11661c207
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: "try:\n    return user.email\nexcept:\n    return ''"
+    initial_value_expression: true
+    label: Email
+    name: default-user-settings-field-email
+    order: 202
+    placeholder: Email
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: email
+  conditions: []
+  identifiers:
+    pk: ec8bddba-a727-4062-821e-5a8f0c979561
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: "try:\n    return user.attributes.get(\"settings\", {}).get(\"\
+      locale\", \"\")\nexcept:\n    return ''"
+    initial_value_expression: true
+    label: Locale
+    name: default-user-settings-field-locale
+    order: 203
+    placeholder: Locale
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: ak-locale
+  conditions: []
+  identifiers:
+    pk: 11f64c54-10d2-44ec-aafe-184d1120c3fc
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    field_key: <REDACTED>
+    initial_value: ''
+    initial_value_expression: false
+    label: Username
+    name: default-source-enrollment-field-username
+    order: 100
+    placeholder: Username
+    placeholder_expression: false
+    required: true
+    sub_text: ''
+    type: username
+  conditions: []
+  identifiers:
+    pk: c6fce469-c806-404c-ba66-0fcf7e8c9e6f
+  model: authentik_stages_prompt.prompt
+  permissions: []
+  state: present
+- attrs:
+    fields:
+    - 2922535e-73e8-47d4-a775-ce75ca23a073
+    - d93c5c63-beac-43ad-bdb8-d65bb035ffd8
+    name: default-password-change-prompt
+    validation_policies:
+    - ec68d67a-e3dc-4ae4-a2e2-28ed87adddb0
+  conditions: []
+  identifiers:
+    pk: 5bcdffd7-1375-48c4-bc30-0c2c7a2f0a8a
+  model: authentik_stages_prompt.promptstage
+  permissions: []
+  state: present
+- attrs:
+    fields:
+    - ec8bddba-a727-4062-821e-5a8f0c979561
+    - 11f64c54-10d2-44ec-aafe-184d1120c3fc
+    - 46ba4cfb-6348-4415-b850-13b11661c207
+    - 36786c00-5f9b-492f-b9be-09c0a14d2554
+    name: default-user-settings
+    validation_policies:
+    - db7a1351-aacc-429b-8a0b-64b77712de54
+  conditions: []
+  identifiers:
+    pk: 03eeb6b2-e77b-4e19-b7ef-d51325d51c71
+  model: authentik_stages_prompt.promptstage
+  permissions: []
+  state: present
+- attrs:
+    fields:
+    - 6f8ee8a4-686a-4f6b-8183-9b848e8c2c39
+    - 86561f60-62b6-4f44-b0f7-779587d8179a
+    - 984c6f03-ef6b-4606-bba5-9284b574fbd9
+    - b1763da9-b926-4fef-8c71-cd215978e182
+    - 243ac665-d0c6-4721-ab83-b877938d1688
+    name: stage-default-oobe-password
+    validation_policies:
+    - 9dbb1f6c-1863-4807-9ff0-cc39cfe9a85b
+  conditions: []
+  identifiers:
+    pk: 7ff94aac-1607-4fc4-bbe3-bdbdb355e1df
+  model: authentik_stages_prompt.promptstage
+  permissions: []
+  state: present
+- attrs:
+    fields:
+    - c6fce469-c806-404c-ba66-0fcf7e8c9e6f
+    name: default-source-enrollment-prompt
+    validation_policies: []
+  conditions: []
+  identifiers:
+    pk: 2b9f61b3-adbb-4d91-9cb2-320416ce6ad6
+  model: authentik_stages_prompt.promptstage
+  permissions: []
+  state: present
+- attrs:
+    geoip_binding: no_binding
+    name: default-source-enrollment-login
+    network_binding: no_binding
+    remember_device: days=30
+    remember_me_offset: seconds=0
+    session_duration: seconds=0
+    terminate_other_sessions: false
+  conditions: []
+  identifiers:
+    pk: 3977c67b-91ed-4ea7-b0a2-f645d97d75a9
+  model: authentik_stages_user_login.userloginstage
+  permissions: []
+  state: present
+- attrs:
+    geoip_binding: no_binding
+    name: default-source-authentication-login
+    network_binding: no_binding
+    remember_device: days=30
+    remember_me_offset: seconds=0
+    session_duration: seconds=0
+    terminate_other_sessions: false
+  conditions: []
+  identifiers:
+    pk: ea987478-98f2-4a43-8fbd-f920b30e1de7
+  model: authentik_stages_user_login.userloginstage
+  permissions: []
+  state: present
+- attrs:
+    geoip_binding: no_binding
+    name: default-authentication-login
+    network_binding: no_binding
+    remember_device: days=30
+    remember_me_offset: seconds=0
+    session_duration: seconds=0
+    terminate_other_sessions: false
+  conditions: []
+  identifiers:
+    pk: 3d7c6301-56f8-4dc4-bf17-98cfb584dc06
+  model: authentik_stages_user_login.userloginstage
+  permissions: []
+  state: present
+- attrs:
+    name: default-invalidation-logout
+  conditions: []
+  identifiers:
+    pk: 977f89ce-8e77-441f-b3a9-e1f18b7f28c4
+  model: authentik_stages_user_logout.userlogoutstage
+  permissions: []
+  state: present
+- attrs:
+    create_users_as_inactive: false
+    create_users_group: null
+    name: default-source-enrollment-write
+    user_creation_mode: always_create
+    user_path_template: ''
+    user_type: external
+  conditions: []
+  identifiers:
+    pk: 6e228291-dba5-4da3-91b0-70b4a9ea91fb
+  model: authentik_stages_user_write.userwritestage
+  permissions: []
+  state: present
+- attrs:
+    create_users_as_inactive: false
+    create_users_group: null
+    name: default-password-change-write
+    user_creation_mode: never_create
+    user_path_template: ''
+    user_type: external
+  conditions: []
+  identifiers:
+    pk: 2f8cc5ad-08cf-4a1d-89fc-fd47d703a87f
+  model: authentik_stages_user_write.userwritestage
+  permissions: []
+  state: present
+- attrs:
+    create_users_as_inactive: false
+    create_users_group: null
+    name: default-user-settings-write
+    user_creation_mode: never_create
+    user_path_template: ''
+    user_type: external
+  conditions: []
+  identifiers:
+    pk: 06fa1f5c-fdae-4a04-a723-e0d140701d74
+  model: authentik_stages_user_write.userwritestage
+  permissions: []
+  state: present
+- attrs:
+    crontab: 44 */3 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 8afae007-bb2e-4801-8662-956fea32bb9c
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 9 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 76bd5f54-ef14-4e7e-aed9-17656fec3516
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 9-59/5 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 0950efbc-745c-469e-be3c-d7ced1290212
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 35 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 7a4e2f40-f0fb-4e21-8672-8e590e5a91c1
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 20 10 * * 2
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 5a7fcd37-9bc2-4e78-981b-867d48f208fa
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 15 */4 * * *
+    paused: false
+    rel_obj_id: cf4a4569-cc1e-4010-b7bb-a67b791f06ca
+  conditions: []
+  identifiers:
+    pk: 1d7d4dc8-5186-4200-b02e-03d0ec8e1c99
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 15 */4 * * *
+    paused: false
+    rel_obj_id: 37615ff2-9436-4c2d-98e9-6744017f0d1c
+  conditions: []
+  identifiers:
+    pk: 6e6908af-e04e-4ec7-86e9-fcf5a481a357
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 7 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 6c7ae8cd-01a3-4175-bde0-5025c30df9c7
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 47 23 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 74a70c10-84a3-4ac0-86e4-83c6b40b3e5b
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 25 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 6af1ca09-e37c-4d33-85d9-97337398f5e9
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 47 23 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: f528115d-f0b8-493b-9304-806d76efd533
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 21 */2 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: a14ffb37-95d0-49bb-a174-2f09cf08f5f0
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 20 */8 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 4cf6e4c4-ff38-4bfd-8741-10f5a760f6e5
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 54 */8 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 1b01a758-0474-4c66-bbcc-fe92b1a13421
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 1 */12 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 1f97bd58-a053-42f2-9118-490adf8e38a0
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 29 */24 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: 3866c949-9f2e-4501-8ad7-b4d99dc5ead2
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 37 */8 * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: cf225676-409a-4577-9233-1a3a6439d22e
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 2-59/5 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: f6d9aef2-5d99-4f30-bc1c-a1c0e8121809
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 3-59/15 * * * *
+    paused: false
+    rel_obj_id: af02922d-b1e5-40cd-8c24-5948e141d623
+  conditions: []
+  identifiers:
+    pk: 032df982-67f8-4811-bf87-15d888a83970
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    crontab: 3-59/5 * * * *
+    paused: false
+    rel_obj_id: null
+  conditions: []
+  identifiers:
+    pk: f5e9a46c-d669-4f12-9167-e3a3ca396cce
+  model: authentik_tasks_schedules.schedule
+  permissions: []
+  state: present
+- attrs:
+    attributes: {}
+    branding_custom_css: ''
+    branding_default_flow_background: /static/dist/assets/images/flow_background.jpg
+    branding_favicon: /static/dist/assets/icons/icon.png
+    branding_logo: /static/dist/assets/icons/icon_left_brand.svg
+    branding_map_tiles: ''
+    branding_title: authentik
+    client_certificates: []
+    default: true
+    default_application: null
+    domain: authentik-default
+    flow_authentication: e9b3de6f-2b4c-4b34-8dad-6006e44850c3
+    flow_device_code: null
+    flow_invalidation: 0c3b6615-8363-412a-8fb7-dc89ef8455bc
+    flow_lockdown: null
+    flow_recovery: null
+    flow_request: 23f3cfa7-5941-489d-b7b7-37d011bf0562
+    flow_unenrollment: null
+    flow_user_settings: 3c5abbaf-cfba-47aa-8a7c-139f2d9f4f24
+    flow_user_switch: null
+    web_certificate: null
+  conditions: []
+  identifiers:
+    pk: d96c5f2e-ff7f-4511-820a-4594679a67d5
+  model: authentik_brands.brand
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Brand
+    path: default/default-brand.yaml
+  conditions: []
+  identifiers:
+    pk: 4f1c98df-bfba-415e-a844-613ad062a04a
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: authentik Bootstrap
+    path: system/bootstrap.yaml
+  conditions: []
+  identifiers:
+    pk: 24c4a8d6-14be-4284-b4e3-169c20b3d20f
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - RBAC - Read-only
+    path: default/rbac-role-read-only.yaml
+  conditions: []
+  identifiers:
+    pk: 72523e13-4db4-4646-9af7-080b6957d5ae
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: false
+    name: Default - Out-of-box-experience flow
+    path: default/flow-oobe.yaml
+  conditions: []
+  identifiers:
+    pk: cca7a69c-f2f7-47c3-bb6a-6a417313fb62
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - RBAC - Agent Users
+    path: default/rbac-role-agents.yaml
+  conditions: []
+  identifiers:
+    pk: 8f2de6f4-ca0f-4377-b10f-5bc1cb983c1f
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Source pre-authentication flow
+    path: default/flow-default-source-pre-authentication.yaml
+  conditions: []
+  identifiers:
+    pk: 0c046b62-6885-4bc0-9298-20790e081ac0
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - TOTP MFA setup flow
+    path: default/flow-default-authenticator-totp-setup.yaml
+  conditions: []
+  identifiers:
+    pk: b40deeb8-38e2-4cd4-acf2-69e75eff32f0
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - SCIM Provider - Mappings
+    path: system/providers-scim.yaml
+  conditions: []
+  identifiers:
+    pk: 7bf52311-10b8-4553-8160-9c8a524320a5
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - SAML Provider - Mappings
+    path: system/providers-saml.yaml
+  conditions: []
+  identifiers:
+    pk: 5716f4ba-de3f-46a5-b97f-a323eaa87199
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Static MFA setup flow
+    path: default/flow-default-authenticator-static-setup.yaml
+  conditions: []
+  identifiers:
+    pk: 1831c688-5489-44de-944c-cb4f8a4297a9
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - OAuth2 Provider - Scopes
+    path: system/providers-oauth2.yaml
+  conditions: []
+  identifiers:
+    pk: 25cd04ed-ab98-4c7d-8b6b-e8334d75391b
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - Google Workspace Provider - Mappings
+    path: system/providers-google-workspace.yaml
+  conditions: []
+  identifiers:
+    pk: 71693d30-e32d-492f-9d7d-f39294d95457
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - Proxy Provider - Scopes
+    path: system/providers-proxy.yaml
+  conditions: []
+  identifiers:
+    pk: 2de38bb4-3b54-46fd-bc61-988a025cbad4
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - WebAuthn MFA setup flow
+    path: default/flow-default-authenticator-webauthn-setup.yaml
+  conditions: []
+  identifiers:
+    pk: fd4dd1c0-64b4-4d05-a819-3a6523b10c6c
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Authentication flow
+    path: default/flow-default-authentication-flow.yaml
+  conditions: []
+  identifiers:
+    pk: 7d9e176c-a4a6-4906-a01b-78651aabf386
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - User settings flow
+    path: default/flow-default-user-settings-flow.yaml
+  conditions: []
+  identifiers:
+    pk: 27946b35-e610-41bc-8226-1c4b629b32b6
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Events Transport & Rules
+    path: default/events-default.yaml
+  conditions: []
+  identifiers:
+    pk: 79a872ef-687a-4913-9572-70f47c4b6961
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Request flow
+    path: default/flow-default-request-flow.yaml
+  conditions: []
+  identifiers:
+    pk: 32900260-8f58-4d86-b081-833c58a90d6e
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - Object Attributes - User
+    path: system/object-attributes-user.yaml
+  conditions: []
+  identifiers:
+    pk: fd449171-85d3-4a7f-8a6e-f9ba042417fc
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - Kerberos Source - Mappings
+    path: system/sources-kerberos.yaml
+  conditions: []
+  identifiers:
+    pk: 2c5d86d6-27d8-47b0-9f42-23e291d33dff
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - LDAP Source - Mappings
+    path: system/sources-ldap.yaml
+  conditions: []
+  identifiers:
+    pk: eb84d787-4013-4d5b-9f0f-7ce8aff00d92
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Provider authorization flow (explicit consent)
+    path: default/flow-default-provider-authorization-explicit-consent.yaml
+  conditions: []
+  identifiers:
+    pk: d6a7fc86-b84e-4db4-a3b4-fb4fbe9396e7
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Source enrollment flow
+    path: default/flow-default-source-enrollment.yaml
+  conditions: []
+  identifiers:
+    pk: 666d819e-a96f-4258-8fe1-1181066d15bb
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Invalidation flow
+    path: default/flow-default-invalidation-flow.yaml
+  conditions: []
+  identifiers:
+    pk: 6d6e124b-4e43-4568-bcda-212bc717c215
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Provider authorization flow (implicit consent)
+    path: default/flow-default-provider-authorization-implicit-consent.yaml
+  conditions: []
+  identifiers:
+    pk: bebb8f9f-12be-4cca-8986-1704d942f3d2
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Migration - Remove old prompt fields
+    path: migrations/migrate-prompt-name.yaml
+  conditions: []
+  identifiers:
+    pk: 78dc7a03-5aee-4e6d-aaa6-43cc2ce5a72e
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Password change flow
+    path: default/flow-password-change.yaml
+  conditions: []
+  identifiers:
+    pk: c143250c-e59e-402f-874e-8e773e587db2
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - RAC Provider - Mappings
+    path: system/providers-rac.yaml
+  conditions: []
+  identifiers:
+    pk: ac69517d-4291-4ab3-a714-adbe21625d94
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Source authentication flow
+    path: default/flow-default-source-authentication.yaml
+  conditions: []
+  identifiers:
+    pk: 4287f9e8-d490-4bd6-892d-1c3114ff5801
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: System - Microsoft Entra Provider - Mappings
+    path: system/providers-microsoft-entra.yaml
+  conditions: []
+  identifiers:
+    pk: 7e645af6-01f8-4a2f-b2cf-915ee9a10b07
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    content: ''
+    context: {}
+    enabled: true
+    name: Default - Provider invalidation flow
+    path: default/flow-default-provider-invalidation.yaml
+  conditions: []
+  identifiers:
+    pk: 8a8a3c4a-bb1b-4db5-b174-5653b58ccb67
+  model: authentik_blueprints.blueprintinstance
+  permissions: []
+  state: present
+- attrs:
+    expression: "# Field reference:\n# https://developers.google.com/admin-sdk/directory/reference/rest/v1/users#User\n\
+      # Google require givenName and familyName to be set\ngivenName, familyName =\
+      \ request.user.name, \" \"\nformatted = request.user.name + \" \"\n# This default\
+      \ sets givenName to the name before the first space\n# and the remainder as\
+      \ family name\n# if the user's name has no space the givenName is the entire\
+      \ name\nif \" \" in request.user.name:\n    givenName, _, familyName = request.user.name.partition(\"\
+      \ \")\n    formatted = request.user.name\nuser = {\n    \"name\": {\n      \
+      \  \"fullName\": formatted,\n        \"familyName\": familyName.strip(),\n \
+      \       \"givenName\": givenName.strip(),\n        \"displayName\": formatted,\n\
+      \    },\n    \"suspended\": not request.user.is_active,\n}\nif not connection:\n\
+      \    user[\"password\"] = request.user.password\nreturn user"
+    managed: goauthentik.io/providers/google_workspace/user
+    name: 'authentik default Google Workspace Mapping: User'
+  conditions: []
+  identifiers:
+    pk: 4c625763-59f9-46bc-ab5b-be509e6b2a3e
+  model: authentik_providers_google_workspace.googleworkspaceprovidermapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "# Field reference:\n# https://developers.google.com/admin-sdk/directory/reference/rest/v1/groups#Group\n\
+      return {\n    \"name\": group.name,\n}"
+    managed: goauthentik.io/providers/google_workspace/group
+    name: 'authentik default Google Workspace Mapping: Group'
+  conditions: []
+  identifiers:
+    pk: c74b81c8-8ecc-4e36-b2ce-0ccfd7d68ab0
+  model: authentik_providers_google_workspace.googleworkspaceprovidermapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "# Field reference: (note that keys have to converted to snake_case)\n\
+      # https://learn.microsoft.com/en-us/graph/api/resources/user?view=graph-rest-1.0\n\
+      from msgraph.generated.models.password_profile import PasswordProfile\n\nuser\
+      \ = {\n    \"display_name\": request.user.name,\n    \"account_enabled\": request.user.is_active,\n\
+      \    \"mail_nickname\": request.user.username,\n    \"user_principal_name\"\
+      : request.user.email,\n}\nif connection:\n    # If there is a connection already\
+      \ made (discover or update), we can use\n    # that connection's immutable_id...\n\
+      \    user[\"on_premises_immutable_id\"] = connection.attributes.get(\"on_premises_immutable_id\"\
+      )\nelse:\n    user[\"password_profile\"] = PasswordProfile(\n        password=request.user.password\n\
+      \    )\n    # ...otherwise we set an immutable ID based on the user's UID\n\
+      \    user[\"on_premises_immutable_id\"] = request.user.uid\nreturn user"
+    managed: goauthentik.io/providers/microsoft_entra/user
+    name: 'authentik default Microsoft Entra Mapping: User'
+  conditions: []
+  identifiers:
+    pk: 06f09397-5708-4531-bfab-aed18f50aef7
+  model: authentik_providers_microsoft_entra.microsoftentraprovidermapping
+  permissions: []
+  state: present
+- attrs:
+    expression: "# Field reference: (note that keys have to converted to snake_case)\n\
+      # https://learn.microsoft.com/en-us/graph/api/group-post-groups?view=graph-rest-1.0&tabs=http#request-body\n\
+      return {\n    \"display_name\": group.name,\n    \"mail_enabled\": False,\n\
+      \    \"security_enabled\": True,\n    \"mail_nickname\": slugify(group.name),\n\
+      }"
+    managed: goauthentik.io/providers/microsoft_entra/group
+    name: 'authentik default Microsoft Entra Mapping: Group'
+  conditions: []
+  identifiers:
+    pk: e2f2130e-b180-494a-851b-033948a12c28
+  model: authentik_providers_microsoft_entra.microsoftentraprovidermapping
+  permissions: []
+  state: present
+metadata:
+  labels:
+    blueprints.goauthentik.io/generated: 'true'
+  name: authentik Export - 2026-12-23 07:35:06.778653+00:00
+version: 1

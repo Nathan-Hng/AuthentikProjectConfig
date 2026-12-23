@@ -1,0 +1,21 @@
+{
+    local_certs
+
+    pki {
+        ca local {
+            name "Mystral Internal CA"
+        }
+    }
+}
+
+auth.mystral.internal {
+    reverse_proxy 192.168.100.20:9000
+}
+
+grafana.mystral.internal {
+    reverse_proxy 192.168.100.21:3000
+}
+
+wiki.mystral.internal {
+    reverse_proxy 192.168.100.22:80
+}

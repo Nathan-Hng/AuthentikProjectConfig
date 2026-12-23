@@ -1,0 +1,12 @@
+$TTL 3600
+@   IN  SOA ns1.mystral.internal. admin.mystral.internal. (
+        2026111801 3600 900 604800 3600 )
+
+@   IN  NS  ns1.mystral.internal.
+
+10  IN  PTR ns1.mystral.internal.
+11  IN  PTR proxy.mystral.internal.
+20  IN  PTR srv-authentik.mystral.internal.
+21  IN  PTR srv-grafana.mystral.internal.
+22  IN  PTR srv-bookstack.mystral.internal.
+50  IN  PTR client.mystral.internal.

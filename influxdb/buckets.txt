@@ -1,0 +1,4 @@
+ID			Name		Retention	Shard group duration	Organization ID		Schema Type
+4659d29ba3a1eb7c	_monitoring	168h0m0s	24h0m0s			cd333efd10aec5c5	implicit
+2857eea296e8813c	_tasks		72h0m0s		24h0m0s			cd333efd10aec5c5	implicit
+186b3c845233362a	proxmox		720h0m0s	24h0m0s			cd333efd10aec5c5	implicit

@@ -1,0 +1,22 @@
+$TTL 3600
+@   IN  SOA ns1.mystral.internal. admin.mystral.internal. (
+        2026111801 ; serial (AAAAMMJJnn, à incrémenter à chaque modif)
+        3600       ; refresh
+        900        ; retry
+        604800     ; expire
+        3600 )     ; negative TTL
+
+@   IN  NS  ns1.mystral.internal.
+
+ns1             IN  A   192.168.100.10
+proxy           IN  A   192.168.100.11
+srv-authentik   IN  A   192.168.100.20
+srv-grafana     IN  A   192.168.100.21
+srv-bookstack   IN  A   192.168.100.22
+client          IN  A   192.168.100.50
+
+auth            IN  A   192.168.100.11
+grafana         IN  A   192.168.100.11
+wiki            IN  A   192.168.100.11
+
+ldap            IN  A   192.168.100.20

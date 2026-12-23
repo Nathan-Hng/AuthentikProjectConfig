@@ -1,0 +1,5 @@
+CONTAINER           REPOSITORY                   TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+root-ldap-1         ghcr.io/goauthentik/ldap     2026.8.5            linux/amd64         4c75bd279184        290MB               2 months ago
+root-postgresql-1   postgres                     16-alpine           linux/amd64         aa6cb33cf4c1        419MB               6 weeks ago
+root-server-1       ghcr.io/goauthentik/server   2026.8.5            linux/amd64         602227a86455        1.94GB              2 months ago
+root-worker-1       ghcr.io/goauthentik/server   2026.8.5            linux/amd64         602227a86455        1.94GB              2 months ago

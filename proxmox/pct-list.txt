@@ -1,0 +1,6 @@
+VMID       Status     Lock         Name                
+101        running                 Authentik           
+102        running                 bind9-dns           
+103        running                 Caddy               
+104        running                 Grafana             
+105        running                 Bookstack           
